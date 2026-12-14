@@ -1,1 +1,2 @@
-import os as o;d=o.getenv('MAKEFUN_INPUT_DIR','/input');t=o.getenv('MAKEFUN_OUTPUT_DIR','/output');i=sorted(o.listdir(d))[0][:-3];l=open(f'{d}/{i}.in','rb').read().split(b'\n');l[-1]==b''and l.pop();l.sort();open(f'{t}/{i}.out','wb').write(b'\n'.join(l)+b'\n'if l else b'')
+import os as o
+i=o.listdir('/input')[0][:-3];l=open(f'/input/{i}.in','rb').read().split(b'\n');l[-1]==b''and l.pop();l.sort();open(f'/output/{i}.out','wb').write(b'\n'.join(l)+b'\n'*bool(l))
